@@ -1,0 +1,346 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /* =========================================================
+     DEFAULT THEME: LUXURY OFF-WHITE iOS 26 LIQUID GLASS
+     ========================================================= */
+  :root,
+  html[data-theme='light'] {
+    --vora-bg: #f6f4ef;
+    --vora-text: #141c2c;
+    --vora-text-soft: #475266;
+    --vora-text-muted: #768094;
+    --vora-gold: #b88433;
+    --vora-gold-bright: #cfa04f;
+    --vora-gold-soft: rgba(198, 146, 62, 0.14);
+    --vora-border: rgba(20, 28, 44, 0.09);
+    --vora-surface-subtle: rgba(255, 255, 255, 0.52);
+    --vora-input-bg: rgba(255, 255, 255, 0.72);
+    --vora-select-bg: #faf8f4;
+    --vora-badge-bg: rgba(20, 28, 44, 0.07);
+    --vora-backdrop-scrim: rgba(20, 25, 36, 0.36);
+
+    --glass-bg: linear-gradient(
+      145deg,
+      rgba(255, 255, 255, 0.78) 0%,
+      rgba(252, 250, 246, 0.56) 52%,
+      rgba(248, 241, 228, 0.50) 100%
+    );
+    --glass-border: rgba(255, 255, 255, 0.85);
+    --glass-shadow:
+      0 20px 50px -22px rgba(24, 34, 56, 0.14),
+      0 4px 16px -6px rgba(24, 34, 56, 0.06),
+      inset 0 1.5px 0 0 rgba(255, 255, 255, 0.95),
+      inset 0 -1px 0 0 rgba(184, 132, 51, 0.10);
+
+    --glass-strong-bg: linear-gradient(
+      155deg,
+      rgba(255, 255, 255, 0.88) 0%,
+      rgba(249, 247, 242, 0.84) 60%,
+      rgba(253, 249, 241, 0.88) 100%
+    );
+    --glass-strong-border: rgba(255, 255, 255, 0.92);
+    --glass-strong-shadow:
+      0 26px 64px -20px rgba(20, 30, 50, 0.18),
+      0 2px 10px -2px rgba(20, 30, 50, 0.06),
+      inset 0 1.5px 0 0 rgba(255, 255, 255, 1),
+      inset 0 0 0 1px rgba(184, 132, 51, 0.12);
+
+    --pill-bg: rgba(255, 255, 255, 0.66);
+    --pill-border: rgba(20, 28, 44, 0.10);
+    --pill-hover-bg: rgba(255, 255, 255, 0.92);
+    --pill-hover-border: rgba(184, 132, 51, 0.45);
+    --pill-shadow: 0 4px 14px -6px rgba(20, 28, 44, 0.10), inset 0 1px 0 rgba(255, 255, 255, 0.95);
+
+    --pill-active-bg: linear-gradient(135deg, #1b2840 0%, #263653 100%);
+    --pill-active-border: rgba(212, 165, 86, 0.55);
+    --pill-active-text: #fdf7ea;
+    --pill-active-shadow: 0 10px 24px -10px rgba(20, 32, 56, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+
+    --slider-track: rgba(20, 28, 44, 0.14);
+  }
+
+  /* =========================================================
+     DARK THEME: REFINED ARCHITECTURAL TITANIUM GREY (NOT BLACK)
+     ========================================================= */
+  html[data-theme='dark'] {
+    --vora-bg: #272b32;
+    --vora-text: #f3f4f6;
+    --vora-text-soft: #cfd5df;
+    --vora-text-muted: #9aa3b2;
+    --vora-gold: #e6bd72;
+    --vora-gold-bright: #f5d89b;
+    --vora-gold-soft: rgba(230, 189, 114, 0.14);
+    --vora-border: rgba(255, 255, 255, 0.12);
+    --vora-surface-subtle: rgba(255, 255, 255, 0.06);
+    --vora-input-bg: rgba(255, 255, 255, 0.08);
+    --vora-select-bg: #313640;
+    --vora-badge-bg: rgba(255, 255, 255, 0.10);
+    --vora-backdrop-scrim: rgba(24, 27, 33, 0.62);
+
+    --glass-bg: linear-gradient(
+      145deg,
+      rgba(255, 255, 255, 0.12) 0%,
+      rgba(255, 255, 255, 0.055) 50%,
+      rgba(230, 189, 114, 0.045) 100%
+    );
+    --glass-border: rgba(255, 255, 255, 0.16);
+    --glass-shadow:
+      0 20px 48px -20px rgba(14, 16, 20, 0.50),
+      inset 0 1px 0 0 rgba(255, 255, 255, 0.24),
+      inset 0 -1px 0 0 rgba(255, 255, 255, 0.05);
+
+    --glass-strong-bg: linear-gradient(
+      155deg,
+      rgba(56, 62, 72, 0.84) 0%,
+      rgba(44, 49, 57, 0.90) 60%,
+      rgba(52, 57, 66, 0.88) 100%
+    );
+    --glass-strong-border: rgba(255, 255, 255, 0.19);
+    --glass-strong-shadow:
+      0 26px 64px -18px rgba(12, 14, 18, 0.62),
+      inset 0 1px 0 0 rgba(255, 255, 255, 0.28),
+      inset 0 0 0 1px rgba(230, 189, 114, 0.09);
+
+    --pill-bg: rgba(255, 255, 255, 0.09);
+    --pill-border: rgba(255, 255, 255, 0.15);
+    --pill-hover-bg: rgba(255, 255, 255, 0.16);
+    --pill-hover-border: rgba(230, 189, 114, 0.45);
+    --pill-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.20);
+
+    --pill-active-bg: linear-gradient(135deg, rgba(245, 216, 155, 0.26), rgba(230, 189, 114, 0.14));
+    --pill-active-border: rgba(230, 189, 114, 0.65);
+    --pill-active-text: #fff8ea;
+    --pill-active-shadow: 0 8px 24px -8px rgba(230, 189, 114, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.40);
+
+    --slider-track: rgba(255, 255, 255, 0.20);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--vora-bg);
+    transition: background-color 320ms ease, color 320ms ease;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'SF Pro Display', system-ui, sans-serif;
+    background-color: var(--vora-bg);
+    color: var(--vora-text);
+    overflow-x: hidden;
+    transition: background-color 320ms ease, color 320ms ease;
+  }
+
+  html[dir='rtl'] body {
+    font-family: 'Cairo', 'Plus Jakarta Sans', system-ui, sans-serif;
+  }
+}
+
+/* =========================================================
+   iOS 26 LIQUID GLASS MATERIAL SYSTEM
+   ========================================================= */
+.liquid-glass {
+  background: var(--glass-bg);
+  backdrop-filter: blur(28px) saturate(190%);
+  -webkit-backdrop-filter: blur(28px) saturate(190%);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow);
+  transition: background 280ms ease, border-color 240ms ease, box-shadow 260ms ease, transform 240ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.liquid-glass-strong {
+  background: var(--glass-strong-bg);
+  backdrop-filter: blur(38px) saturate(210%);
+  -webkit-backdrop-filter: blur(38px) saturate(210%);
+  border: 1px solid var(--glass-strong-border);
+  box-shadow: var(--glass-strong-shadow);
+}
+
+.liquid-pill {
+  background: var(--pill-bg);
+  backdrop-filter: blur(18px) saturate(175%);
+  -webkit-backdrop-filter: blur(18px) saturate(175%);
+  border: 1px solid var(--pill-border);
+  box-shadow: var(--pill-shadow);
+  color: var(--vora-text);
+  transition: all 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.liquid-pill:hover {
+  background: var(--pill-hover-bg);
+  border-color: var(--pill-hover-border);
+}
+
+.liquid-pill-active {
+  background: var(--pill-active-bg);
+  border: 1px solid var(--pill-active-border);
+  color: var(--pill-active-text);
+  box-shadow: var(--pill-active-shadow);
+}
+
+.gold-shimmer-btn {
+  background: linear-gradient(135deg, #f3d494 0%, #dfae5c 48%, #c28b39 100%);
+  color: #141c2c;
+  font-weight: 700;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  box-shadow:
+    0 12px 28px -10px rgba(194, 139, 57, 0.52),
+    inset 0 1px 0 rgba(255, 255, 255, 0.78);
+  transition: transform 180ms cubic-bezier(0.22, 1, 0.36, 1), filter 180ms ease, box-shadow 180ms ease;
+}
+
+.gold-shimmer-btn:hover {
+  filter: brightness(1.05);
+  transform: translateY(-1px);
+  box-shadow:
+    0 16px 32px -10px rgba(194, 139, 57, 0.62),
+    inset 0 1px 0 rgba(255, 255, 255, 0.85);
+}
+
+.gold-shimmer-btn:active {
+  transform: scale(0.985);
+}
+
+/* Semantic Theme Helpers */
+.vora-text {
+  color: var(--vora-text);
+}
+.vora-text-soft {
+  color: var(--vora-text-soft);
+}
+.vora-text-muted {
+  color: var(--vora-text-muted);
+}
+.vora-gold {
+  color: var(--vora-gold);
+}
+.vora-border {
+  border-color: var(--vora-border);
+}
+.vora-subtle-surface {
+  background: var(--vora-surface-subtle);
+  border: 1px solid var(--vora-border);
+}
+.vora-input {
+  background: var(--vora-input-bg);
+  border: 1px solid var(--vora-border);
+  color: var(--vora-text);
+  transition: border-color 180ms ease, background-color 180ms ease;
+}
+.vora-input::placeholder {
+  color: var(--vora-text-muted);
+}
+.vora-input:focus {
+  border-color: var(--vora-gold);
+  outline: none;
+}
+.vora-select {
+  background: var(--vora-select-bg);
+  border: 1px solid var(--vora-border);
+  color: var(--vora-text);
+}
+.vora-select:focus {
+  border-color: var(--vora-gold);
+  outline: none;
+}
+.vora-scrim {
+  background: var(--vora-backdrop-scrim);
+}
+
+.ig-story-ring {
+  background: conic-gradient(
+    from 215deg,
+    #f5d896,
+    #d69f48,
+    #0f2447,
+    #94a3b8,
+    #f5d896
+  );
+  padding: 2.5px;
+}
+
+/* Subtle studio checkerboard for uploaded logo preview */
+.logo-checker-bg {
+  background-image:
+    linear-gradient(45deg, rgba(148, 163, 184, 0.14) 25%, transparent 25%),
+    linear-gradient(-45deg, rgba(148, 163, 184, 0.14) 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, rgba(148, 163, 184, 0.14) 75%),
+    linear-gradient(-45deg, transparent 75%, rgba(148, 163, 184, 0.14) 75%);
+  background-size: 14px 14px;
+  background-position: 0 0, 0 7px, 7px -7px, -7px 0;
+}
+
+/* Custom sleek range slider (touch-friendly on mobile) */
+input[type='range'].glass-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--slider-track);
+  outline: none;
+  touch-action: pan-y;
+}
+
+input[type='range'].glass-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 21px;
+  height: 21px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #fff8e7, #d8a34c);
+  border: 2px solid #ffffff;
+  box-shadow: 0 2px 10px rgba(184, 132, 51, 0.45);
+  cursor: pointer;
+}
+
+@media (min-width: 640px) {
+  input[type='range'].glass-slider {
+    height: 5px;
+  }
+  input[type='range'].glass-slider::-webkit-slider-thumb {
+    width: 17px;
+    height: 17px;
+  }
+}
+
+/* iOS safe-area bottom inset helper */
+.pb-safe {
+  padding-bottom: max(1rem, env(safe-area-inset-bottom));
+}
+
+/* Prevent iOS Safari auto-zoom on form fields (<16px font triggers zoom) */
+@media (max-width: 639px) {
+  .vora-input,
+  .vora-select {
+    font-size: 16px !important;
+  }
+}
+
+/* Floating ambient orbs */
+@keyframes floatOrb {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(18px, -22px, 0) scale(1.06);
+  }
+}
+
+.animate-orb {
+  animation: floatOrb 16s ease-in-out infinite;
+}
+
+.animate-orb-slow {
+  animation: floatOrb 22s ease-in-out infinite reverse;
+}
+
+/* Hide scrollbars cleanly for horizontal pill rails */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

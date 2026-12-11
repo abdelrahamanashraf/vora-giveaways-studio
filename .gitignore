@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+.env.*
+.vercel
+*.log
+.DS_Store
+server/data/
+server/uploads/
+WhatsApp Image*.jpeg

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6D99C" />
+      <stop offset="50%" stop-color="#E2B264" />
+      <stop offset="100%" stop-color="#B9823C" />
+    </linearGradient>
+  </defs>
+  <circle cx="64" cy="64" r="62" fill="#091933" stroke="url(#gold)" stroke-width="3" />
+  <path d="M29 39h18c5 0 9 3 12 8l13 22-9 13c-3 4-9 4-12 0L29 39z" fill="url(#gold)" />
+  <path d="M92 39H76c-6 0-11 4-13 10l-4 11 10 15 23-36z" fill="url(#gold)" opacity="0.92" />
+  <path d="M98 22l2.8 8.2L109 33l-8.2 2.8L98 44l-2.8-8.2L87 33l8.2-2.8z" fill="url(#gold)" />
+  <text x="64" y="103" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-weight="700" font-size="18" letter-spacing="7">VORA</text>
+</svg>
